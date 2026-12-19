@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FahameyAI — Comprendre pourquoi tu te trompes</title>
+<meta name="description" content="Tuteur pédagogique intelligent bilingue pour diagnostiquer la cause des erreurs en Python.">
+<meta name="theme-color" content="#101536">
+<link rel="icon" href="/static/assets/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Caveat:wght@600&family=Hanken+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<section id="welcome" class="welcome" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+  <div class="welcome-glow welcome-glow-a"></div>
+  <div class="welcome-glow welcome-glow-b"></div>
+  <button id="welcome-enter" class="welcome-card" type="button" aria-label="Entrer dans FahameyAI">
+    <img class="welcome-logo" src="/static/assets/logo-on-dark.png" alt="FahameyAI">
+    <span id="welcome-title" class="welcome-kicker">Votre tuteur Python intelligent</span>
+    <span class="welcome-enter"><span>Entrer dans l'application</span><span aria-hidden="true">→</span></span>
+  </button>
+</section>
+<header class="top"><div class="top-in">
+  <a class="brand" href="#/" aria-label="FahameyAI">
+    <img src="/static/assets/app-icon.png" alt="" width="34" height="34">
+    <span class="w">Fahamey<span style="color:var(--margin)">AI</span></span></a>
+  <nav class="nav" id="nav" aria-label="Navigation"></nav>
+  <div class="spacer"></div>
+  <div class="seg" role="group" aria-label="Langue / Language"><button id="lang-fr" aria-pressed="true">FR</button><button id="lang-en" aria-pressed="false">EN</button></div>
+  <button class="chip" id="theme" aria-label="Thème clair / sombre">🌗</button>
+  <button class="chip" id="user"></button>
+</div></header>
+<main id="app" tabindex="-1"></main>
+<nav class="bottom-nav" id="bnav" aria-label="Navigation mobile"></nav>
+<div id="toast" class="toast hidden" role="status"></div>
+<dialog id="login"><form method="dialog" id="login-form">
+  <h2 id="login-title" style="font-size:26px;margin-bottom:8px"></h2><p id="login-sub" class="muted"></p>
+  <div class="field"><input class="input" id="login-name" maxlength="60" autocomplete="given-name"></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="login-ok" value="ok"></button><button class="btn ghost" id="login-skip" value="skip" formnovalidate></button></div>
+</form></dialog>
+<script src="/static/js/i18n.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>

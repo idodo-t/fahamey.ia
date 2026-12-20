@@ -85,7 +85,8 @@ def health():
 def config():
     try:
         import pytesseract  # noqa: F401
-        tess = True
+        import shutil
+        tess = bool(shutil.which("tesseract"))
     except Exception:
         tess = False
     return {"llm": llm.available, "ocr": "llm-vision" if llm.available else ("tesseract" if tess else None),
